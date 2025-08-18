@@ -15,7 +15,7 @@ public class MyntraOrderE2E extends BaseClass {
 
 	public static void main(String[] args) throws InterruptedException, AWTException, IOException {
 
-		//to suppress notifications on myntra 
+		//to suppress notifications on myntra AJEET
 		ChromeOptions options=new ChromeOptions();
 		suppressWebApplicationNotification(options);
 
